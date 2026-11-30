@@ -489,12 +489,16 @@ základ, ne běžecká specifika — objem plazmy, ekonomiku). Re-adaptace 2–4
   ~3020); váha jen 2 vážení (83,4; 84,7) → výsledek udržování: **udržovací
   základ ~2500 → hubnutí od 23.11. základ 2000** (`07`).
 
-### Týden 23.–29.11. — retest, lehčí (~33 km) — průběžně
+### Týden 23.–29.11. — retest, 28,5 km (plán ~33), LR ve sněhu
 | Datum | Trénink | Tempo | Avg HR | % LTHR | D+ |
 |---|---|---|---|---|---|
 | Po 23.11. | *volno* (pull v datech není) | | | | |
 | Út 24.11. | 4,54 km easy (+ 4 strides v plánu) | 5:49 | 150 | 87 % | 66 m |
 | St 25.11. | 10,61 km **retest 30 min = 6,33 km** (4:44) | 4:44 (test) | — | — | 101 m |
+| Čt 26.11. | *volno* + lower (přesunut ze St; v datech není) | | | | |
+| Pá 27.11. | *vynecháno* (sníh, neodhrabané cesty) | | | | |
+| So 28.11. | *volno* + upper (11 sérií) | | | | |
+| Ne 29.11. | 13,33 km long run (sníh, namrzlé cesty, vlastní trasa) | 6:45 | 144 | 84 % | 219 m |
 
 - **Út:** prvních 10 min 6:14 ✓, GAP @ HR 143–150 6:02, nad 153 bpm 31 %.
   Strides v datech nevidět (žádný úsek pod 4:00 kromě 5 s na konci).
@@ -503,8 +507,18 @@ základ, ne běžecká specifika — objem plazmy, ekonomiku). Re-adaptace 2–4
   **VDOT ~41,2** (`02`). Tep ze zápěstí nepoužitelný (9.–16. min 173–192,
   pak 156–166) → LTHR 172 beze změny. Tříslo 0/10. Threshold od 25.11.
   **4:50–5:00** (`02`, `05`).
-- Váha: Po 82,9, St 82,4 — hubnutí od 23.11. (základ 2000); první týden
-  hlavně glykogen a voda.
+- **Ne LR:** sníh a namrzlé cesty, kus neprošlapaných ~10 cm (sportovec) → 6:47,
+  GAP 6:35 (22.11.: 5:57), km 7 ve sněhu 8:06, seběhy ~6:20 opatrně. DMR
+  +188/−190 m. HR 136–151 po km, max 162, plynulý (bez artefaktů jako na
+  retestu), nad 153 jen 10 %, decoupling 2,8 % → **intenzita LR v pořádku,
+  tempo a efektivita nesrovnatelné** (sníh). Na trasy z planneru ~15 %.
+- **Tříslo:** do kopce mírně obě strany, na rovině a z kopce 0 → spíš sníh
+  (zvedání kolen v hlubokém sněhu = flexory a adduktory); před T 1.12. testy (`12`).
+- **Pá easy vynechán** (sníh, neodhrabané cesty) — nenahrazováno (So = den před LR).
+- Gym: upper So (11 sérií); pull Po a lower Čt v datech nejsou.
+- Váha: 82,9 / 82,4 / 82,4 / 83,3 / 82,6 (5 vážení ze 7), průměr **82,52**
+  vs. 83,52 (9.–15.11.) → −1,0 kg = první týden hubnutí, hlavně glykogen
+  a voda; ladění základu až Po 7.12. (`07`).
 
 ## Klíčové trendy
 

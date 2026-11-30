@@ -1,13 +1,13 @@
 # Knowledge Base: Marathon Training
 
-**Vytvořeno:** 18.9.2026 · **Aktualizováno:** 25.11.2026 (retest 25.11.: VDOT ~41,2, threshold 4:50–5:00; hubnutí od 23.11. základ 2000; log do 15.11.)
+**Vytvořeno:** 18.9.2026 · **Aktualizováno:** 30.11.2026 (log do 29.11.; retest 25.11.: VDOT ~41,2, threshold 4:50–5:00; hubnutí od 23.11. základ 2000)
 **Cílový závod:** Vodafone Prague Marathon, **neděle 2.5.2027**
 **Generálka:** Generali Prague Half Marathon, **sobota 3.4.2027**
 **Cíl:** A = **3:40–3:50**, B = sub-4:00 (jistota), 3:30 bonus; dlouhodobě
 zlepšovat rychlost. Závodní tempo podle PM 3.4.
 **Aktuální fáze:** hlavní blok do 20.12. po tříslu L (27.10., odeznělo):
-16.–22.11. 36,4 km (T 4× 1,5 km, LR 13,0), **23.–29.11. lehčí týden s retestem
-(✅ 25.11.: VDOT ~41,2 → threshold 4:50–5:00)**, od 23.11. hubnutí (základ 2000);
+23.–29.11. 28,5 km (retest ✅ VDOT ~41,2 → threshold 4:50–5:00; LR 13,3 ve sněhu),
+**30.11.–6.12. ~37 km: T 4× 1,5 km, LR 14, 4 běhy (kancl Po + St)**, od 23.11. hubnutí (základ 2000);
 kyčel L ≤1/10 → kyčle po každém běhu (`09`). Cíl k 20.12. ~45 km / LR ~17 (`04`).
 
 ## Obsah

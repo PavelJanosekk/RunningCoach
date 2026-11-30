@@ -106,7 +106,7 @@ nezmizí do minuty, je horší znamení.
 | Út 17.11. | T 4× 1,5 km @ 4:55–5:05 (hodinky!), konec repu ≤168; lower ~50 % odpoledne |
 | Po 23.11. | udržování hotové → skutečný udržovací základ; od 23.11. hubnutí = základ − 500 |
 | ✅ **St 25.11.** | **Retest 30 min:** 6,33 km / 4:44 (31.8.: 6,22 / 4:50) → VDOT ~41,2, směr ~3:45; threshold **4:50–5:00**; tep ze zápěstí nepoužitelný → LTHR 172; tříslo 0; lower odpoledne |
-| 30.11. | 5. běh v týdnu (posunuto z 9.11. — tříslo) |
+| 7.12. | 5. běh v týdnu (posunuto z 9.11. — tříslo; z 30.11. — kancl Po + St, max 4 běhy) |
 | 20.12. | ~45 km/tý a LR ~17 (přepočteno 8.11., dřív 55 / 22)? LR 17: 500 ml DIY iont + med/želé; Gruzie = jídlo udržovací |
 | Leden | ~50 km a LR 20 před Thajskem |
 | 27.1. | konec hubnutí — váha vs. cíl ~80 kg? |

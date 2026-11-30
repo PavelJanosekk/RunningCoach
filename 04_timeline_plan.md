@@ -1,6 +1,6 @@
 # Timeline do maratonu 2.5.2027
 
-**Aktualizováno:** 25.11.2026 (retest ✅ 25.11.: VDOT ~41,2 → threshold 4:50–5:00; rozpis 23.–29.11.; kancl Út + Čt → kvalita ve St; blok do 20.12. přepočten 8.11.)
+**Aktualizováno:** 30.11.2026 (týden 23.–29.11. hotový, retest ✅ VDOT ~41,2 → threshold 4:50–5:00; rozpis 30.11.–6.12., kancl Po + St; blok do 20.12. přepočten 8.11.)
 → **24 týdnů do závodu**
 **Závody:** Generali Prague Half Marathon **So 3.4.2027** · Vodafone Prague
 Marathon **Ne 2.5.2027** (ověřeno na runczech.com). Registrovat oba v říjnu
@@ -145,8 +145,8 @@ Po návratu bude HR při stejném tempu 1–2 týdny nižší (aklimatizace) —
 | 4 | 2.–8.11. | ✅ 29,2 (plán 26–28) | ✅ 10,7 | ✗ | tříslo odeznělo; kyčel L mírně; kyčle 0, nohy 0; gym jen pull + push |
 | 5 | 9.–15.11. | ✅ 32,7 (plán 31–33) | ✅ 12,0 | ✅ T 3× 1,5 km (4:49–4:51, rychle) | kyčel L 0–1/10; strides vynechané; easy start rychle (5:10–5:26); gym pull + push + 1× Copenhagen |
 | 6 | 16.–22.11. | ✅ 36,4 (plán 34–36) | ✅ 13,0 | ✅ T 4× 1,5 km | LR nejlepší pocit za dlouho, tříslo L 0, na posl. kopci 1/10; lower a Copenhagen v datech nejsou; So pull místo upper |
-| 7 | 23.–29.11. | ~32 | 13–14 | ✅ **retest St 25.11.: 6,33 km / 4:44 → VDOT ~41,2** | lehčí kvůli testu; lower odpoledne po testu; T nově 4:50–5:00, LTHR 172 (HR z retestu nepoužitelný); od 23.11. hubnutí |
-| 8 | 30.11.–6.12. | 38–40 | 15 | T + strides | **5. běh** |
+| 7 | 23.–29.11. | ✅ 28,5 (plán ~32; Pá vynechán – sníh) | ✅ 13,3 (sníh, +188 m) | ✅ **retest St 25.11.: 6,33 km / 4:44 → VDOT ~41,2** | lower až Čt 26.11.; Ne LR ve sněhu, tříslo do kopce mírně obě strany, jinak 0; T nově 4:50–5:00, LTHR 172; od 23.11. hubnutí |
+| 8 | 30.11.–6.12. | ~37 (4 běhy) | 14 (strop 1,10× 13,33 = 14,7) | T 4× 1,5 km + strides | kancl Po + St a volno před LR → max 4 běhy, **5. běh od 7.12.** |
 | 9 | 7.–13.12. | 42–44 | 16 | T + Q2 (kopce / 20 min steady) | |
 | 10 | 14.–20.12. | 44–46 | 17 | T | LR 17: 500 ml DIY iont + med/želé; před Gruzií nepřidávat |
 
@@ -194,15 +194,40 @@ První 2 týdny nesrovnávat efektivitu (návrat, DOMS).
 Strides: po rovině nebo do kopce, ne z kopce. Na vrcholu musí jít ještě
 přidat — když ne, ubrat (20.10. byla horní hranice, 3:04–3:27).
 
-### Týden 23.–29.11. — konkrétně (retest 30 min, lehčí, ~33 km)
+### Týden 30.11.–6.12. — konkrétně (T 4× 1,5 km @ 4:50–5:00, LR 14, ~37 km, kancl Po + St)
+```
+Po 30.  Volno (kancl) + pull + kyčle 10 min
+Út 1.   Threshold ~10 km: rozklus 2 km, 4× 1,5 km @ 4:50–5:00, mezi 2 min klus, výklus 1,5 km → odpoledne LOWER jako 26.11. (2 série) + Copenhagen
+St 2.   Volno (kancl) + push + kyčle 10 min
+Čt 3.   Easy 7 km + 4 strides
+Pá 4.   Easy 6 km → Copenhagen + kyčle
+So 5.   Volno + upper
+Ne 6.   Long run 14 km
+```
+- **4 běhy, ne 5:** kancl Po + St (bez běhu) a 1 den volna před LR → zbývají
+  Út, Čt, Pá, Ne. 5. běh od 7.12. podle dnů v kanclu.
+- **Novinka týdne = LR 14 km** (strop 1,10× 13,33 = 14,7; v tabulce bylo 15 =
+  nad stropem). Lower zůstává na 2 sériích, 3. série a plyometrie až od 7.12.
+  (1 novinka za týden; 29.11. tříslo do kopce ve sněhu mírně obě strany).
+- **Út threshold:** hodinky 4:50–5:00, cílit na ~4:55, konec repu ≤168. Jen
+  na odhrabaném rovném asfaltu; na ledu podle úsilí (3–5 slov). Před během
+  5 testů třísla ≤2/10, poskok 0 (`12`) — jinak Út easy 7 km a T Čt nebo Pá
+  (kvalita smí být 2 dny před LR). Lower Út = 5 dní před LR ✓.
+- **Čt strides** jen na suchém nebo odhrabaném povrchu, jinak vynechat.
+- **Ne LR** po prošlapaných cestách (žádné objevování v hlubokém sněhu); při
+  hodně sněhu na čas ~95 min. Prvních 10 min ≥5:45.
+- **Kalorie:** hubnutí, základ 2000; Út (T) a Ne (LR) plně nakrmené (k = 1,0).
+  První ladění základu Po 7.12. (`07`).
+
+### Týden 23.–29.11. — konkrétně (retest 30 min, lehčí, ~33 km) — ✅ 28,5 km
 ```
 Po 23.  Volno + pull + kyčle 10 min; hubnutí, základ 2000 (`07`), vážit denně
-Út 24.  (kancl) Easy 4–5 km + 4 strides
+Út 24.  ✅ (kancl) Easy 4,54 km (strides v datech nevidět)
 St 25.  ✅ Threshold retest 10,6 km: 30 min = 6,33 km (4:44; 31.8. 4:50) → VDOT ~41,2; tříslo 0 → odpoledne LOWER ~50 % + Copenhagen
-Čt 26.  Volno (kancl) + push + kyčle 10 min
-Pá 27.  Easy 5–6 km → Copenhagen
-So 28.  Volno + upper
-Ne 29.  Long run 13 km
+Čt 26.  Volno (kancl) + ✅ LOWER (přesunut ze St)
+Pá 27.  ✗ Volno – easy vynechán (sníh, neodhrabané cesty; nenahrazováno)
+So 28.  ✅ Volno + upper (11 sérií)
+Ne 29.  ✅ Long run 13,33 km ve sněhu (6:47, HR 144, +188 m)
 ```
 - **Novinka týdne = retest** (1 věc/týden), objem lehčí (~33 km).
 - **St retest** (protokol jako 31.8.): **stejná trasa jako test 31.8.**
@@ -221,6 +246,11 @@ Ne 29.  Long run 13 km
 - **Lower ~50 %** jako 17.11. (v datech nebyl → váhy neprogresovat), 3 RIR.
   Copenhagen St + Pá (ne den před LR).
 - **Kalorie:** od 23.11. hubnutí, základ **2000** (ověřený udržovací 2500, `07`) — ve Fitness Hub nastaveno.
+- ✅ **Týden 28,5 km** (plán ~33): Pá easy vynechán (sníh, neodhrabané cesty; So = den
+  před LR → nenahrazováno), lower přesunut na Čt 26.11. Ne LR 13,33 km ve sněhu a po
+  namrzlých cestách, vlastní trasa: 6:47 (GAP 6:35, o ~40 s/km pomaleji než 22.11.),
+  HR 144 (plynulý, věrohodný), nad 153 jen 10 %, decoupling 2,8 % → intenzita OK,
+  tempo nesrovnatelné. Tříslo do kopce mírně obě strany, rovina a z kopce 0.
 
 ### Týden 16.–22.11. — konkrétně (T 4× 1,5 km, lower zpět, ~36 km) — ✅ 36,4 km
 ```
