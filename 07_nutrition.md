@@ -109,8 +109,9 @@ navíc(běh) = k × váha_kg × km          váha = 7denní průměr
   k = 1,0    threshold a long run (klíčové tréninky)
 
 kcal_den = základ
-         + navíc(běhy dnes, kromě LR)
-         + ½ navíc(LR dnes) + ½ navíc(LR zítra)
+         + navíc(běhy dnes, kromě klíčových)
+         + ½ navíc(klíčový dnes) + ½ navíc(klíčový zítra)
+  klíčový = long run nebo threshold (oba ráno; od 30.11.)
 
 základ = 2000 kcal hubnutí / 2500 udržování (den bez běhu, posilovna +0)
 bílkoviny 175 g · tuky 50 g · sacharidy = (kcal − 700 − 450) / 4
@@ -120,8 +121,9 @@ zaokrouhlit na 50 kcal
   nezávisle na tempu → 15 km stojí 3× víc než 5 km, ne méně za kilometr.
 - **k = 0,75 u easy** vrátí ~80 % ceny běhu; deficit pak s objemem roste
   jen pomalu. **k = 1,0 u klíčových** — deficit na nich stojí kvalitu.
-- **LR napůl:** ½ den předem (glykogen na start), ½ v den LR (regenerace).
-  Den před LR je volno, takže základ + ½ LR.
+- **LR a threshold napůl** (threshold od 30.11., sportovec): ½ den předem
+  (glykogen na ranní start — hlavně večeře), ½ v den tréninku (regenerace).
+  Den před LR je volno, takže základ + ½ LR. Týdenní součet se nemění.
 - **Fueling během běhu** (iont, med, želé, gely) jde **navíc nad cíl** — nešetřit.
 - **Jídlo před během** (víc sacharidů den před LR, rýžové chlebíčky před LR)
   zapisovat jako normální jídlo, ne fueling: na to je ½ LR v cíli den předem
