@@ -146,7 +146,7 @@ Po návratu bude HR při stejném tempu 1–2 týdny nižší (aklimatizace) —
 | 5 | 9.–15.11. | ✅ 32,7 (plán 31–33) | ✅ 12,0 | ✅ T 3× 1,5 km (4:49–4:51, rychle) | kyčel L 0–1/10; strides vynechané; easy start rychle (5:10–5:26); gym pull + push + 1× Copenhagen |
 | 6 | 16.–22.11. | ✅ 36,4 (plán 34–36) | ✅ 13,0 | ✅ T 4× 1,5 km | LR nejlepší pocit za dlouho, tříslo L 0, na posl. kopci 1/10; lower a Copenhagen v datech nejsou; So pull místo upper |
 | 7 | 23.–29.11. | ✅ 28,5 (plán ~32; Pá vynechán – sníh) | ✅ 13,3 (sníh, +188 m) | ✅ **retest St 25.11.: 6,33 km / 4:44 → VDOT ~41,2** | lower až Čt 26.11.; Ne LR ve sněhu, tříslo do kopce mírně obě strany, jinak 0; T nově 4:50–5:00, LTHR 172; od 23.11. hubnutí |
-| 8 | 30.11.–6.12. | ~37 (4 běhy) | 14 (strop 1,10× 13,33 = 14,7) | T 4× 1,5 km + strides | kancl Po + St a volno před LR → max 4 běhy, **5. běh od 7.12.** |
+| 8 | 30.11.–6.12. | ~40 (5 běhů) | 14 (strop 1,10× 13,33 = 14,7) | T 4× 1,5 km (pás) + strides | **5. běh = St ráno před kanclem**; kancl Po + St |
 | 9 | 7.–13.12. | 42–44 | 16 | T + Q2 (kopce / 20 min steady) | |
 | 10 | 14.–20.12. | 44–46 | 17 | T | LR 17: 500 ml DIY iont + med/želé; před Gruzií nepřidávat |
 
@@ -194,25 +194,31 @@ První 2 týdny nesrovnávat efektivitu (návrat, DOMS).
 Strides: po rovině nebo do kopce, ne z kopce. Na vrcholu musí jít ještě
 přidat — když ne, ubrat (20.10. byla horní hranice, 3:04–3:27).
 
-### Týden 30.11.–6.12. — konkrétně (T 4× 1,5 km @ 4:50–5:00, LR 14, ~37 km, kancl Po + St)
+### Týden 30.11.–6.12. — konkrétně (T 4× 1,5 km na pásu, 5. běh, LR 14, ~40 km, kancl Po + St)
 ```
 Po 30.  Volno (kancl) + pull + kyčle 10 min
-Út 1.   Threshold ~10 km: rozklus 2 km, 4× 1,5 km @ 4:50–5:00, mezi 2 min klus, výklus 1,5 km → odpoledne LOWER jako 26.11. (2 série) + Copenhagen
-St 2.   Volno (kancl) + push + kyčle 10 min
-Čt 3.   Easy 7 km + 4 strides
-Pá 4.   Easy 6 km → Copenhagen + kyčle
+Út 1.   Threshold ~10 km na pásu (sklon 1 %): rozklus 2 km, 4× 1,5 km @ 12,2 km/h (4:55), mezi 2 min klus, výklus 1,5 km → odpoledne LOWER jako 26.11. (2 série) + Copenhagen
+St 2.   (kancl) Easy 4–5 km ráno před prací, HR ≤150 → push + kyčle 10 min
+Čt 3.   Easy 6 km + 4 strides
+Pá 4.   Easy 5 km → Copenhagen + kyčle
 So 5.   Volno + upper
 Ne 6.   Long run 14 km
 ```
-- **4 běhy, ne 5:** kancl Po + St (bez běhu) a 1 den volna před LR → zbývají
-  Út, Čt, Pá, Ne. 5. běh od 7.12. podle dnů v kanclu.
-- **Novinka týdne = LR 14 km** (strop 1,10× 13,33 = 14,7; v tabulce bylo 15 =
+- **Novinka týdne = 5. běh:** St ráno před kanclem, 4–5 km hodně lehce (den po T +
+  lower, svalovka OK, do efektivity nepočítat). Čt a Pá o 1 km kratší → ~40 km
+  (plán 38–40). Vynechat, když v Út nevyjdou testy třísla nebo je ve St tříslo /
+  svalovka horší → pak 4 běhy (~36 km). Ráno tma a led: osvětlené posypané ulice
+  (čelovka, nesmeky) nebo pás.
+- **LR 14 km** = běžná progrese pod stropem (1,10× 13,33 = 14,7; v tabulce bylo 15 =
   nad stropem). Lower zůstává na 2 sériích, 3. série a plyometrie až od 7.12.
-  (1 novinka za týden; 29.11. tříslo do kopce ve sněhu mírně obě strany).
-- **Út threshold:** hodinky 4:50–5:00, cílit na ~4:55, konec repu ≤168. Jen
-  na odhrabaném rovném asfaltu; na ledu podle úsilí (3–5 slov). Před během
-  5 testů třísla ≤2/10, poskok 0 (`12`) — jinak Út easy 7 km a T Čt nebo Pá
-  (kvalita smí být 2 dny před LR). Lower Út = 5 dní před LR ✓.
+  (29.11. tříslo do kopce ve sněhu mírně obě strany).
+- **Út threshold na pásu** (všude led): sklon 1 % (= rovina venku), úseky
+  12,2 km/h (4:55; pásmo 12,0–12,4), pauzy ~8 km/h, rozklus 9,6–10,4 km/h.
+  Větrák a pití; uvnitř je tep vyšší → rozhoduje tempo a pocit (3–5 slov),
+  konec repu ≤168 orientačně (>170 → −0,2 km/h). Na hodinkách běh na pásu,
+  vzdálenost po běhu opravit podle pásu; na Stravu „pás, 1 %“ (do efektivity
+  nepočítat). Před během 5 testů třísla ≤2/10, poskok 0 (`12`) — jinak Út easy
+  a T Čt nebo Pá (kvalita smí být 2 dny před LR). Lower Út = 5 dní před LR ✓.
 - **Čt strides** jen na suchém nebo odhrabaném povrchu, jinak vynechat.
 - **Ne LR** po prošlapaných cestách (žádné objevování v hlubokém sněhu); při
   hodně sněhu na čas ~95 min. Prvních 10 min ≥5:45.

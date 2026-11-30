@@ -7,7 +7,7 @@
 zlepšovat rychlost. Závodní tempo podle PM 3.4.
 **Aktuální fáze:** hlavní blok do 20.12. po tříslu L (27.10., odeznělo):
 23.–29.11. 28,5 km (retest ✅ VDOT ~41,2 → threshold 4:50–5:00; LR 13,3 ve sněhu),
-**30.11.–6.12. ~37 km: T 4× 1,5 km, LR 14, 4 běhy (kancl Po + St)**, od 23.11. hubnutí (základ 2000);
+**30.11.–6.12. ~40 km: T 4× 1,5 km (pás), LR 14, 5. běh St ráno před kanclem**, od 23.11. hubnutí (základ 2000);
 kyčel L ≤1/10 → kyčle po každém běhu (`09`). Cíl k 20.12. ~45 km / LR ~17 (`04`).
 
 ## Obsah
