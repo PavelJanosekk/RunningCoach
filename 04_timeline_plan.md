@@ -197,8 +197,8 @@ přidat — když ne, ubrat (20.10. byla horní hranice, 3:04–3:27).
 ### Týden 30.11.–6.12. — konkrétně (T 4× 1,5 km na pásu, 5. běh, LR 14, ~40 km, kancl Po + St)
 ```
 Po 30.  Volno (kancl) + pull + kyčle 10 min
-Út 1.   Threshold ~10 km na pásu (sklon 1 %): rozklus 2 km, 4× 1,5 km @ 12,2 km/h (4:55), mezi 2 min klus, výklus 1,5 km → odpoledne LOWER jako 26.11. (2 série) + Copenhagen
-St 2.   (kancl) Easy 4–5 km ráno před prací, HR ≤150 → push + kyčle 10 min
+Út 1.   Threshold ~10 km na pásu (sklon 1 %): rozklus 2 km, 4× 1,5 km @ 12,2 km/h (4:55), mezi 2 min klus, výklus 1,5 km → hned po běhu PUSH (gym) → večer LOWER jako 26.11. (2 série) + Copenhagen (doma)
+St 2.   (kancl) Easy 4–5 km ráno před prací, HR ≤150 + kyčle 10 min (push přesunut na Út)
 Čt 3.   Easy 6 km + 4 strides
 Pá 4.   Easy 5 km → Copenhagen + kyčle
 So 5.   Volno + upper
