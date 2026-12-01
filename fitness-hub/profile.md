@@ -11,7 +11,7 @@
 
 ## Denní cíl kalorií
 
-cíl = základ + Σ k × váha × km (běhy dne kromě LR) + ½ LR dnes + ½ LR zítra, zaokrouhleno na 50 kcal. k = 0.75 easy/strides/kopce, 1.0 threshold a LR. Váha = průměr vážení za 7 dní. Sacharidy = zbytek po bílkovinách a tucích. Plán běhů = denní řádky `04_timeline_plan.md`, odběhnuté km nahradí plánované.
+cíl = základ + Σ k × váha × km (běhy dne kromě LR a thresholdu) + ½ LR/thresholdu dnes + ½ zítra, zaokrouhleno na 50 kcal. k = 0.75 easy/strides/kopce, 1.0 threshold a LR. Váha = průměr vážení za 7 dní. Sacharidy = zbytek po bílkovinách a tucích. Plán běhů = denní řádky `04_timeline_plan.md`, odběhnuté km nahradí plánované.
 Jídlo během běhu (`fueling`) se do cíle nepočítá.
 
 ## Režimy
@@ -24,4 +24,4 @@ Jídlo během běhu (`fueling`) se do cíle nepočítá.
 - 2027-01-28–2027-02-14: `off` (bez cíle)
 - 2027-02-15 →: `maintenance` (udržování)
 
-Dnes (2026-11-30): režim `cut`, cíl 2000 kcal.
+Dnes (2026-12-01): režim `cut`, cíl 2400 kcal.

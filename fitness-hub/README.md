@@ -25,9 +25,9 @@ Soubory:
   běhu (gely, iont), které se do cíle nepočítají; `items_missing_kcal` = položky bez známých kcal (součet je pak
   podhodnocený).
 - `targets_daily.csv` — denní cíl od 21. 10. 2026 do zítřka: `mode` (cut / maintenance / off), `base_kcal`,
-  `weight_used_kg` (průměr vážení za 7 dní), `runs` (např. `easy:7.0;long_run_tomorrow:10.0`; odběhnuté km
-  nahrazují plánované), `extra_kcal`, `kcal_target` a makra. Dny v režimu `off` cíl nemají. Minulé dny se
-  přepočítávají s dnešními daty (např. pozdějším vážením).
+  `weight_used_kg` (průměr vážení za 7 dní), `runs` (např. `easy:7.0;long_run_tomorrow:10.0`,
+  `threshold_tomorrow:10.0`; odběhnuté km nahrazují plánované), `extra_kcal`, `kcal_target` a makra. Dny
+  v režimu `off` cíl nemají. Minulé dny se přepočítávají s dnešními daty (např. pozdějším vážením).
 - `daily_metrics.csv` — váha, kroky, spánek, klidový tep po dnech. Denní součet kroků pod 50 z hodinek je
   zástupná hodnota (Samsung Health bez hodinek), proto je prázdný.
 - `weeks.csv` — týdenní přehled: běh vs. plán z `04_timeline_plan.md`, posilovna, průměrný příjem (jen přes
