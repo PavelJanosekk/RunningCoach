@@ -1545,3 +1545,11 @@ date,meal,label,food,amount_g,kcal,protein_g,carbs_g,fat_g,fiber_g,sugar_g,food_
 2026-12-01,lunch,mražená zelenina čínská směs Agro,mražená zelenina čínská směs Agro,200,52.5,2.6,7.7,1.5,5.0,4.7,kaloricke_tabulky
 2026-12-01,second_dinner,Kukuřičné chlebíčky,Kukuřičné chlebíčky,30,116.1,2.4,25.0,0.7,0.6,7.0,usda
 2026-12-01,second_dinner,Nutella (čokoládovo-oříšková pomazánka),Nutella (čokoládovo-oříšková pomazánka),55,296.4,3.0,34.3,16.4,3.0,29.7,usda
+2026-12-01,lunch,Kebab v tortille,Kebab v tortille,450,670.5,53.6,50.1,27.6,,,recipe
+2026-12-02,breakfast,Bageta celozrnná,Bageta celozrnná,200,478.0,16.7,98.2,2.1,8.4,0.0,usda
+2026-12-02,breakfast,šunka vepřová dušená nejvyšší jakosti,šunka vepřová dušená nejvyšší jakosti,200,237.0,38.0,1.0,9.0,0.0,,kaloricke_tabulky
+2026-12-02,dinner,Pizza,Pizza se sýrem (pizzerie),250,665.0,28.5,83.3,24.2,5.8,8.9,usda
+2026-12-02,dinner,anglicka zlanina,slanina anglická,40,161.0,4.2,0.0,16.0,,,kaloricke_tabulky
+2026-12-02,dinner,mozarrella,Mozzarella plnotučná,60,179.4,13.3,1.4,13.3,0.0,0.0,usda
+2026-12-02,dinner,rajcatove sugo,Rajčatová omáčka sterilovaná,120,28.8,1.4,6.4,0.4,1.8,4.3,usda
+2026-12-02,dinner,vejce,vejce slepičí,50,75.6,6.2,0.5,5.4,,0.2,kaloricke_tabulky
