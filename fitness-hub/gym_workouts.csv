@@ -139,3 +139,4 @@ date,start_local,end_local,duration_min,ended_by,name,source,working_sets,exerci
 2026-11-18,2026-11-18 16:03,2026-11-18 16:45,41,auto_idle,Push,manual,15,7,5360,,19f90836-63f2-406a-aec7-586b4a0315e8
 2026-11-21,2026-11-21 09:04,2026-11-21 10:00,56,user,Pull,manual,15,6,4522,,9bb668fa-14d9-42ee-9422-8c9f993fb6db
 2026-11-28,2026-11-28 10:45,2026-11-28 11:37,52,user,Trénink,manual,11,5,3240,,5e2c5112-94d6-4bef-829a-f2a3e7985e8d
+2026-12-03,2026-12-03 15:32,2026-12-03 16:19,48,auto_idle,Push,manual,19,9,6155,,b3cd44a8-f8c1-4b35-80a4-a8a452ffa212
