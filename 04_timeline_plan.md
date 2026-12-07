@@ -1,6 +1,6 @@
 # Timeline do maratonu 2.5.2027
 
-**Aktualizováno:** 30.11.2026 (týden 23.–29.11. hotový, retest ✅ VDOT ~41,2 → threshold 4:50–5:00; rozpis 30.11.–6.12., kancl Po + St; blok do 20.12. přepočten 8.11.)
+**Aktualizováno:** 7.12.2026 (rozpis 7.–13.12.: T Út + Q2 Pá na pásu, LR 15, kancl jen Po; gym minimum 2× týdně; blok do 20.12. přepočten 8.11.)
 → **24 týdnů do závodu**
 **Závody:** Generali Prague Half Marathon **So 3.4.2027** · Vodafone Prague
 Marathon **Ne 2.5.2027** (ověřeno na runczech.com). Registrovat oba v říjnu
@@ -147,7 +147,7 @@ Po návratu bude HR při stejném tempu 1–2 týdny nižší (aklimatizace) —
 | 6 | 16.–22.11. | ✅ 36,4 (plán 34–36) | ✅ 13,0 | ✅ T 4× 1,5 km | LR nejlepší pocit za dlouho, tříslo L 0, na posl. kopci 1/10; lower a Copenhagen v datech nejsou; So pull místo upper |
 | 7 | 23.–29.11. | ✅ 28,5 (plán ~32; Pá vynechán – sníh) | ✅ 13,3 (sníh, +188 m) | ✅ **retest St 25.11.: 6,33 km / 4:44 → VDOT ~41,2** | lower až Čt 26.11.; Ne LR ve sněhu, tříslo do kopce mírně obě strany, jinak 0; T nově 4:50–5:00, LTHR 172; od 23.11. hubnutí |
 | 8 | 30.11.–6.12. | ~40 (5 běhů) | 14 (strop 1,10× 13,33 = 14,7) | T 4× 1,5 km (pás) + strides | **5. běh = St ráno před kanclem**; kancl Po + St |
-| 9 | 7.–13.12. | 42–44 | 16 | T + Q2 (kopce / 20 min steady) | |
+| 9 | 7.–13.12. | ~44 | 15 (strop 1,10× 13,96 = 15,4) | T 4× 1,5 km (pás) + Q2 20 min steady (pás) | kancl jen Po; gym minimum 2× týdně (A Út, B Pá / So doma) |
 | 10 | 14.–20.12. | 44–46 | 17 | T | LR 17: 500 ml DIY iont + med/želé; před Gruzií nepřidávat |
 
 Přepracováno 15.10.: v Indonésii 1 běh místo 2/týden → start na 70 %
@@ -193,6 +193,33 @@ Prvních 10 min ≥5:45/km, HR ≤150, objem nepřidávat.
 První 2 týdny nesrovnávat efektivitu (návrat, DOMS).
 Strides: po rovině nebo do kopce, ne z kopce. Na vrcholu musí jít ještě
 přidat — když ne, ubrat (20.10. byla horní hranice, 3:04–3:27).
+
+### Týden 7.–13.12. — konkrétně (T Út + Q2 Pá na pásu, LR 15, ~44 km, kancl jen Po)
+```
+Po 7.   Volno (kancl) + kyčle 10 min
+Út 8.   Threshold ~10,5 km na pásu (sklon 1 %): rozklus 2 km, 4× 1,5 km @ 12,2 km/h (4:55), mezi 2 min klus, výklus 1,5 km → hned po běhu gym A
+St 9.   Easy 6 km po rovině, HR ≤150 + kyčle 10 min
+Čt 10.  Easy 5 km + 4 strides + kyčle 10 min
+Pá 11.  Q2 steady ~7 km na pásu: rozklus 2 km, 20 min @ 11,1–11,4 km/h (5:15–5:25, HR 154–162), výklus 1,5 km → hned po běhu gym B + Copenhagen
+So 12.  Volno (gym B doma jen pokud nebyl v Pá)
+Ne 13.  Long run 15 km
+```
+- **Novinka týdne = Q2** (první 20 min steady). Kancl jen Po → threshold a lower
+  v Út, do Q2 v Pá 3 dny. Svalovka z úterka v Pá → místo Q2 easy 6 km.
+- **Út threshold na pásu** jako 1.12.: 12,2 km/h (4:55), konec repu ≤168
+  orientačně (>170 → −0,2 km/h; 1.12. byl 4. rep ~173). Hodinky = běh na pásu,
+  vzdálenost po běhu opravit (1.12. se uložil jako venkovní 3,1 km).
+- **Ne LR 15 km** (strop 1,10× 13,96 = 15,4). Prvních 10 min ≥5:45, easy HR
+  138–153, nesmeky a odklizené cesty. Fueling zatím nic.
+- **Gym minimum (od 7.12., zima + 5 běhů):** 2× týdně full-body, ~10–14
+  těžkých sérií na trénink, 4–6 sérií/sval/týden, 1–3 RIR, váhy držet.
+  A = Út po thresholdu (lower 2 série @ 3 RIR: BSS, RDL, lýtka + bench + přítah
+  + Copenhagen), B = Pá po Q2 nebo So doma s jednoručkami (upper, bez nohou).
+  Šablony „Zima A“, „Zima B“, „Zima B doma“ ve Fitness Hub. Špatný týden →
+  aspoň 1× těžký full-body. Lower v datech od 21.10. chybí → 3. série až po
+  2 odjetých lower.
+- **Kalorie:** hubnutí, základ 2000; Út (threshold) a Ne (LR) plně nakrmené,
+  protein 175 g (minulý týden Út–Čt málo).
 
 ### Týden 30.11.–6.12. — konkrétně (T 4× 1,5 km na pásu, 5. běh, LR 14, ~40 km, kancl Po + St)
 ```
