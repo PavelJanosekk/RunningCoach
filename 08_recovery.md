@@ -4,7 +4,7 @@
 
 | # | Co | Status |
 |---|---|---|
-| 1 | **Sacharidy kolem tréninku** | ⚠️ záměrný deficit do 27.1. (kromě udržování 2.–22.11. a Gruzie) → kalorie podle vzorce, navíc za běh do sacharidů — viz `07` |
+| 1 | **Sacharidy kolem tréninku** | ✓ od 8.12. udržování až do maratonu (hubnutí ukončeno) → kalorie podle vzorce, navíc za běh do sacharidů — viz `07` |
 | 2 | **Spánek** | ✅ ~8 h stabilně |
 | 3 | Řízení zátěže (pravidla v `04`, návratový protokol) | ✓ |
 | 4 | Krevní testy (ferritin, D, …) | ⬜ Út 10.11. (odloženo, rýma) |

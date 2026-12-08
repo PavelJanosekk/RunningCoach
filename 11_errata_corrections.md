@@ -122,6 +122,14 @@ před LR, porušovaly tuto errata a byly nahrazeny.
 Zobecněno ze 2 běhů. Na ostatních 41 easy bězích se to v této míře nedělo.
 Problém je tempo strmého úseku z kopce (mechanika), ne HR → cue podle tempa.
 
+## ❌ Týden 30.11.–6.12.: několik novinek naráz v deficitu (moje chyba)
+**Oprava:** plán přidal najednou 5. běh, threshold na pásu a +40 % km
+(28,5 → ~40; nárůst >30 % = víc zranění z objemu, Nielsen 2014) ve 2. týdnu
+hubnutí a bez Copenhagenu (předepsán 2×/tý od 27.10., v datech jen 11.11.;
+lower naposledy 21.10.). K tomu dragon flag 3.12. → tříslo L podruhé (8.12.).
+Platí: **max. 1 novinka za týden, v deficitu nic navíc; prevenci ověřit
+v datech dřív, než se přidá zátěž.**
+
 ---
 
 ## Metapoučení pro budoucí koučování
@@ -139,3 +147,6 @@ Problém je tempo strmého úseku z kopce (mechanika), ne HR → cue podle tempa
 10. **Tvrzení o progresu vždy porovnávat při stejné HR a upravené o sklon (GAP)**.
 11. **Díry v datech (chybějící LR, pauzy) se nejdřív zeptat**, ne interpretovat —
     za pauzou v LR 21.7.–10.8. byla bolest, ne rozvrh.
+12. **Předepsaná prevence se počítá, jen když je v datech** — Copenhagen
+    2×/tý od 27.10., v datech 1×; otázka „byly, jen nezapsané?“ zůstala
+    otevřená a zátěž se přesto zvedala.

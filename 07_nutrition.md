@@ -1,8 +1,17 @@
 # Výživa
 
-## Aktuální stav (11/2026) — 2.–22.11. udržování, pak hubnutí do Thajska
+## Aktuální stav (12/2026) — od 8.12. udržování až do maratonu
 
-**Rozhodnutí sportovce 21.10.2026:** vysekat se do odletu do Thajska (28.1.2027),
+**Rozhodnutí sportovce 8.12.2026: hubnutí končí, udržování až do maratonu**
+(82–83 kg stačí, maraton je priorita; „vždycky začnu katovat a přijde
+zranění“). Obě epizody třísla L přišly ~týden po začátku hubnutí (27.10.,
+hubnutí od 21.10.; 29.11., hubnutí od 23.11.) — souvislost nejistá, pokaždé
+přišla i nová zátěž. Nízká dostupnost energie ale zvyšuje riziko únavových
+zlomenin i u mužů (RED-S) a při poskocích 2–3 kost vyloučit nejde → dokud
+tříslo bolí, deficit ne. **Základ 2500 + běh podle vzorce**, ladit podle váhy
+(tabulka níž). Fitness Hub: režim udržování od 8.12. i 4.–27.1. přepnout v aplikaci.
+
+**Rozhodnutí sportovce 21.10.2026 (ukončeno 8.12.):** vysekat se do odletu do Thajska (28.1.2027),
 pak udržovat nebo nabírat podle potřeby. „Necílit na hubnutí“ a „deficit
 není“ (i v errata `11`) popisují stav 9/2026 — od 21.10. je deficit záměrný.
 **1.11.:** 3 týdny udržování (2.–22.11.) — změřit skutečný výdej a nechat
@@ -14,7 +23,9 @@ tuky 58 g, vláknina 28 g.
 **Váha:** **82,5 kg** (17.–20.10., 4 vážení; v 9/2026 ~85) · 188 cm · tuk ~15 % (odhad)
 Jídelníček, váha a kroky po dnech: `fitness-hub/` (denní export z aplikace).
 
-## Hubnutí do Thajska (21.10.2026–27.1.2027)
+## Hubnutí do Thajska (21.10.–7.12.2026, ukončeno 8.12.)
+Tabulka a fáze do 7.12. jsou historie; tabulka platí znovu pro hubnutí po maratonu.
+
 | Co | Jak | Proč |
 |---|---|---|
 | Tempo | **0,3–0,5 kg/tý** 7denního průměru (~0,5 % váhy) | sportovci s ~1,4 % váhy/tý ztratili výkon, s ~0,7 % ne a přibrali sval (Garthe 2011) |
@@ -27,13 +38,15 @@ Jídelníček, váha a kroky po dnech: `fitness-hub/` (denní export z aplikace)
 **Fáze:**
 - **21.10.–1.11.:** deficit podle vzorce (základ 2000).
 - **2.–22.11.:** udržovací (základ 2500) — změřit výdej, protokol níže.
-- **23.11.–20.12.:** deficit, základ = ověřený udržovací − 500 (objem → 55 km).
-- **Gruzie 21.12.–3.1.:** udržovací (pauza v hubnutí) — lyže + výška, těžko
-  se loguje. Dvoutýdenní pauza výsledek nezhorší (MATADOR 2018, i když u obézních).
-- **4.–27.1.:** deficit podle vzorce (objem 32 → 52 km).
+- **23.11.–7.12.:** deficit, základ 2000 (ověřený udržovací 2500 − 500);
+  7denní průměr 30.11.–6.12. **82,4 kg**. **Ukončeno 8.12.** (tříslo L).
+- **Od 8.12. do maratonu: udržovací** — základ 2500 + běh (vzorec), držet
+  82–83 kg, ladit podle tabulky níž.
+- **Gruzie 21.12.–3.1.:** udržovací — lyže + výška, těžko se loguje.
+- **4.–27.1.:** udržovací (původně deficit).
 - **Thajsko 28.1.–14.2.:** jíst do sytosti, nepočítat.
-- **Od 15.2. (maratonský blok):** **žádný deficit** — udržovat nebo nabírat.
-  Startovní základ ≈ poslední základ + ~500 kcal, pak ladit podle váhy.
+- **Od 15.2. (maratonský blok):** **žádný deficit** — udržovat nebo nabírat,
+  základ jako v lednu, ladit podle váhy.
 
 **Varovné signály nízké energie** (přebíjí váhu → hned +200 kcal do základu):
 klidová HR ráno +5 bpm držící se týden, easy tempo při stejné HR horší o
@@ -90,7 +103,7 @@ a šlachy), objem roste, výdej změřit místo odhadu.
   **ověřený udržovací základ ≈ 2500** (2650 bylo moc; tabulka i příjem
   ukazují na 2500). **Hubnutí od 23.11.: základ 2000** (Fitness Hub
   nastaven 23.11.; udržovací režim přičítá +500 → Gruzie 2500).
-- **Po 16.11. a Po 23.11.:** změna 7denního průměru proti předchozímu týdnu:
+- **Udržování — každé pondělí** (tak i Po 16.11. a 23.11.): změna 7denního průměru proti předchozímu týdnu:
 
 | Změna 7denního průměru | Základ |
 |---|---|
@@ -98,9 +111,10 @@ a šlachy), objem roste, výdej změřit místo odhadu.
 | +0,3 kg a víc | −150 kcal |
 | −0,3 kg a víc | +150 kcal |
 
-- **Od 23.11. hubnutí:** základ = ověřený udržovací − 500 (~0,45 kg/tý);
-  ověřený 2500 → **2000** (23.11.). Cíl Thajsko ~80 kg (~7,5 týdne hubnutí).
-  Vážit denně; první ladění Po 7.12.
+- **23.11.–7.12. hubnutí:** základ 2000 (ověřený udržovací 2500 − 500).
+- **Od 8.12. udržování do maratonu:** základ **2500** + běh, vážit 3–7×/tý.
+  První týden po deficitu přibude ~0,5–1 kg (glykogen a voda, ne tuk) →
+  Po 14.12. neladit; první ladění Po 21.12., po Gruzii Po 11.1.
 
 ## Vzorec denních kalorií (pro Fitness Hub)
 ```
@@ -146,7 +160,7 @@ zaokrouhlit na 50 kcal
 Týden 19.–25.10. podle vzorce: Po 2000 · Út 2350 · St 2450 · Čt 2000 ·
 Pá 2300 · So 2400 · Ne 2400 → průměr ~2270 kcal (14.–20.10. reálně 2004).
 
-**Ladění základu v hubnutí** — každé pondělí od 7.12. (první týden po
+**Ladění základu v hubnutí** (od 8.12. neplatí, jen pro hubnutí po maratonu) — každé pondělí od 7.12. (první týden po
 23.11. zkreslí úbytek glykogenu a vody): tempo = změna 7denního průměru
 za 2 týdny ÷ 2. V udržování 2.–22.11. platí tabulka výše.
 | Tempo hubnutí | Základ |
@@ -161,8 +175,8 @@ Změřeno 14.–20.10.: **197 g/den (2,4 g/kg)**, rozptyl 96–327 g; St–So je
 
 | Období | Běžný den | Kvalita | LR den + den před LR |
 |---|---|---|---|
-| Hubnutí 21.10.–27.1. (kromě 2.–22.11. a Gruzie) | podle vzorce: 2,6 g/kg bez běhu, 3,5–4 g/kg s easy | ~5 g/kg | ~4–5,5 g/kg (vzorec) + fueling navíc |
-| Udržování 2.–22.11. | vzorec se základem 2500: ~4 g/kg bez běhu, ~5 g/kg s easy | — | +1,5 g/kg proti hubnutí |
+| Hubnutí 21.10.–7.12. (kromě 2.–22.11.) | podle vzorce: 2,6 g/kg bez běhu, 3,5–4 g/kg s easy | ~5 g/kg | ~4–5,5 g/kg (vzorec) + fueling navíc |
+| **Udržování (2.–22.11. a od 8.12.)** | vzorec se základem 2500: ~4 g/kg bez běhu, ~5 g/kg s easy | — | +1,5 g/kg proti hubnutí |
 | Gruzie 21.12.–3.1. | udržovací, do sytosti | — | — |
 | Maratonský blok | průměr 5–7 g/kg | | 7–8 g/kg u LR ≥26 km |
 | Závod | carb-load 36–48 h: 8–10 g/kg (660–830 g/den), málo vlákniny | | |
@@ -190,9 +204,9 @@ másla, avokádo, plnotučný řecký jogurt, sýry, ořechy.
 (cíl 200 g ve Fitness Hub snížit).
 
 ## Váha a složení těla
-- 188 cm / 82,5 kg (10/2026) / ~15 % tuku (odhad) → hubnutí do Thajska
-  na **~80 kg**, tempo a fáze viz výše. Každý kg dolů ≈ až ~2,5 min na
-  maratonu, ale nikdy za cenu tréninku.
+- 188 cm / 82,4 kg (12/2026) / ~15 % tuku (odhad) → **od 8.12. udržovat
+  82–83 kg do maratonu** (hubnutí na ~80 kg ukončeno). Každý kg dolů ≈ až
+  ~2,5 min na maratonu, ale nikdy za cenu tréninku — 2× tříslo v deficitu.
 - V deficitu drží sval **váha na čince, ne objem** (`09`).
 - Horní polovina těla na údržbě do 2.5. — další svalová hmota nahoře = kg navíc.
 - Více sacharidů = +1–2 kg glykogenu a vody za první týden. Není to tuk.
@@ -294,6 +308,6 @@ Po tříslu L (27.10., `03`) víc smysl: 25(OH)D a hormony souvisí s kostmi.
 Ne do ~2 týdnů po infekci a ne den po LR / kvalitě — zánět i tvrdý trénink zvedají feritin a CRP (feritin by vyšel
 falešně dobrý).
 KO, ferritin, saturace transferinu, 25(OH)D, CRP + **testosteron, TSH, fT3**
-jako výchozí hodnota — od 21.10. záměrný deficit a při nízké energetické
+jako výchozí hodnota — 21.10.–7.12. záměrný deficit a při nízké energetické
 dostupnosti klesají první (srovnání, kdyby přišly varovné signály). Ferritin <30–35 µg/l = pro
 vytrvalce relevantní deficit. Hraniční hodnoty zopakovat v půlce února.

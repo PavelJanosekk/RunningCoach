@@ -8,10 +8,10 @@
       saturace transferinu, 25(OH)D, CRP) — odloženo z 15.10. kvůli rýmě
       (20.10. ještě mírná): infekce zvedá feritin a CRP; ≥2 týdny po
       odeznění, ne den po LR/kvalitě; **+ testosteron, TSH, fT3** (deficit)
-- [ ] **Udržování 2.–22.11.** (základ 2500 → **2650 od 16.11.**, přenastavit
-      ve Fitness Hub): **vážit každé ráno** (zatím 5 ze 7), jíst na cíl;
-      Po 23.11. → skutečný udržovací; od 23.11. hubnutí do Thajska
-      0,3–0,5 kg/tý na ~80 kg (`07`)
+- [x] **Udržování 2.–22.11.** → ověřený udržovací základ 2500; hubnutí
+      23.11.–7.12. (základ 2000), **ukončeno 8.12.** (tříslo L, `07`)
+- [ ] **Fitness Hub: režim udržování od 8.12. a 4.–27.1.** (v aplikaci je
+      hubnutí do 20.12. a 4.–27.1.) — přepnout v aplikaci, `profile.md` ručně ne
 - [ ] **Data 29.–30.10.:** 29.10. jídlo chybí, 30.10. jen 1 jídlo (1740 kcal)
       — úplné? Kroky do 4.11. ✅, od 5.11. prázdné (do 15.11. pořád) —
       hodinky nenošené, nebo nesynchronizuje? (kroky = výdej)
@@ -26,7 +26,7 @@
 - [ ] **Najít plochý okruh pro threshold** (retest 25.11. ✅ vyřešen trasou testu 31.8.) —
       kandidát: okruh ze So 7.11. (skoro celý do ±2 %), vyzkoušet Čt 12.11.
 - [ ] **Založit intervals.icu** (threshold pace 5:00, LTHR 172, zóny % LTHR)
-- [ ] Na LR ≥17 km (~20.12.): ~500 ml DIY iont + med/želé — větší láhev
+- [ ] Na LR ≥17 km (leden, po tříslu): ~500 ml DIY iont + med/želé — větší láhev
       do vesty, maltodextrin nebo cukr; gely až od března
 - [ ] Boty přidat na Stravu; 2. pár Novablast 5 ~listopad/prosinec
 - [ ] **Hrudní pás Polar H10** — retest 25.11. proběhl bez pásu → tep ze
@@ -36,8 +36,9 @@
       stejném tempu = artefakt.
 - [x] **Strides Út 10.11.** vynechané (sportovec 12.11.) → první po
       tříslu Pá 20.11., do kopce
-- [ ] **Gym 9.–15.11.:** upper So 14.11., druhý Copenhagen a kyčle po
-      bězích v datech nejsou — byly, jen nezapsané?
+- [x] **Gym 9.–15.11.:** upper So 14.11., druhý Copenhagen a kyčle po
+      bězích v datech nejsou — byly, jen nezapsané? → **ne** (sportovec 8.12.:
+      Copenhagen i nohy poslední dobou vynechané; Copenhagen v datech jen 11.11.)
 - [ ] **Efektivita při kanclu Út + Čt:** večerní easy (Út) nejdřív 2–3×
       porovnat s ranními při stejném HR, pak míchat do trendu. Copenhagen
       se loguje jako `legs` → skript blokuje 48 h (LR po pátečním
@@ -48,7 +49,8 @@
       1. lower Čt 15.10. (DOMS do neděle) → ✅ 2. lower St 21.10. (BSS 36 vs
       18 kg ověřit, RIR 1–3) → 3. lower Út 27.10. zrušen (tříslo L) →
       2.–8.11. kyčle 0 → **od 9.11. kyčle po každém běhu + 10 min po
-      pull/push, lower od 16.11. ~50 %** (`09`)
+      pull/push, lower od 16.11. ~50 %** (`09`) → nedělo se (lower naposledy
+      21.10.) → **8.12. tříslo zpět: domácí program fáze 1–3 (`09`)**
 - [ ] **Maska:** na kterých bězích po návratu byla (hlavně 15. a 21.10.)?
       Rozhodne, jestli vysvětluje část ztráty efektivity (max ~5–8 s/km, `03`).
       Do budoucna „maska“ do názvu běhu na Stravě.
@@ -56,15 +58,15 @@
 ## Monitoring — co zapisovat
 | Co | Jak |
 |---|---|
-| Ranní váha | **každé ráno do 23.11.** (udržování), pak 3–7×/tý; Fitness Hub, 7denní průměr |
+| Ranní váha | 3–7×/tý; Fitness Hub, 7denní průměr; od 8.12. udržování → držet 82–83 kg (`07`) |
 | Kroky | hodinky celý den; do 22.11. ~10k/den včetně běhu jako dosud (měření udržovacího, `07`); walking pad místo sezení (`08`) |
 | Klidová HR | ráno vleže po probuzení, 1 min hodinkami, 2–3×/tý (vsedě ~50) do Fitness Hub; +5 bpm držící se týden = +200 kcal |
 | RPE 1–10 | pole "Perceived exertion" na Stravě |
 | Fueling | 1 řádek do popisu běhů ≥75 min (snídaně, gely, ml, GI 0–3) |
-| Gym | Fitness Hub (série, váhy, RIR) |
+| Gym | Fitness Hub (série, váhy, RIR); domácí program jako „Tříslo doma“ (výdrže v s) |
 | Jídlo | Fitness Hub, zvážené, všechno vč. víkendů |
 | Bolest 0–10 | **kyčel L (vnější strana)**, tříslo L, kolena, Achilovka, holeně do popisu běhu |
-| Hop test (tříslo L) | ukončen 8.11. (tříslo bez bolesti); zpět při bolesti třísla na startu: ráno 10 výskoků na L, ≤1 = běh |
+| Hop test (tříslo L) | **znovu každé ráno od 8.12.** (8.12.: 2–3): 10 výskoků na L, ≤1 = běh; do popisu běhu. Ukončit po 2 týdnech nul |
 | Běhy v horku | v názvu "heat" |
 | Běhy s maskou | v názvu "maska" (zvedá HR → do srovnání efektivity nemíchat) |
 | Efektivita | `scripts/efficiency.py` → tempo @ HR 147 (metoda v `03`); srovnávat jen `comparable=True` (≥48 h po nohou, bez masky) a bez DOMS |
@@ -104,13 +106,16 @@ nezmizí do minuty, je horší znamení.
 | Út 10.11. / ✅ Čt 12.11. | krevní test (+ testosteron, TSH, fT3) — výsledky?; ✅ Čt threshold 3× 1,5 km 4:49–4:51/km (GAP 5:00 / 4:54 / 4:43), konec repu HR 168 / 174 / 171 → o 5–10 s/km rychleji než plán (hodinky nastavené 4:50–5:00); při běhu bez bolesti, ve výklusu tlak v kyčli 1/10 (bok kyčle L jako dřív); Pá easy „trochu“, Ne LR chvilku 1/10 |
 | ✅ Po 16.11. | udržování: 83,52 vs 83,90 kg = −0,38 → základ 2500 → **2650** (`07`) |
 | Út 17.11. | T 4× 1,5 km @ 4:55–5:05 (hodinky!), konec repu ≤168; lower ~50 % odpoledne |
-| Po 23.11. | udržování hotové → skutečný udržovací základ; od 23.11. hubnutí = základ − 500 |
+| ✅ Po 23.11. | udržovací základ 2500; hubnutí 23.11.–7.12. (2000), ukončeno 8.12. |
 | ✅ **St 25.11.** | **Retest 30 min:** 6,33 km / 4:44 (31.8.: 6,22 / 4:50) → VDOT ~41,2, směr ~3:45; threshold **4:50–5:00**; tep ze zápěstí nepoužitelný → LTHR 172; tříslo 0; lower odpoledne |
 | St 2.12. | 5. běh v týdnu: easy ráno před kanclem (posunuto z 9.11. — tříslo) |
-| 20.12. | ~45 km/tý a LR ~17 (přepočteno 8.11., dřív 55 / 22)? LR 17: 500 ml DIY iont + med/želé; Gruzie = jídlo udržovací |
-| Leden | ~50 km a LR 20 před Thajskem |
-| 27.1. | konec hubnutí — váha vs. cíl ~80 kg? |
-| 15.2. | udržovat / nabírat, bez deficitu (základ ≈ udržovací z 23.11., ladit podle váhy) |
+| **Út 8.12.** | tříslo L 2–3/10, poskoky 2–3 → bez běhu, domácí program (`09`), udržování (`07`) |
+| Čt 10.12. | první běh: easy 5 km na pásu, jen při poskocích ≤1 |
+| **Pá 11.12.** | poskoky pořád ≥2, bolí chůze / v noci nebo zhoršení → **lékař + MR** |
+| 20.12. | tříslo: poskoky 0, běh 0–1/10? (45 km / LR 17 odloženo 8.12.); Gruzie = jídlo udržovací |
+| Leden | objem a LR přepočítat po Gruzii (pravidlo 1,10×, `04`) |
+| 27.1. | váha drží 82–83 kg? (hubnutí ukončeno 8.12.) |
+| 15.2. | udržovat / nabírat, bez deficitu (základ jako v lednu, ladit podle váhy) |
 | Březen | 3. pár bot (závodní); MP long runy: HR v MP úseku ≤158? kofein test |
 | **So 3.4.2027** | **PM Praha naostro → závodní tempo** (tabulka v `02`) |
 | 17./18.4. | peak LR 30 km s 10–12 km @ MP |
@@ -120,13 +125,13 @@ nezmizí do minuty, je horší znamení.
 | Riziko | Mitigace |
 |---|---|
 | Zranění z dohánění po cestách | návratový protokol 70 → 90 → 100 % (`04`) |
-| Bolest z boku kyčle L (**od 1.11.; 2.–8.11. při běhu ~1–2/10; 9.–15.11. 0–1/10: T 0 (výklus tlak 1/10), Pá „trochu“, Ne LR chvilku 1/10**) | LR ≤1,10× nejdelšího za 30 dní; kyčle po každém běhu + 10 min 2×/tý, bez stlačení (`09`); ≥3/10 nebo roste týden od týdne → LR neprodlužovat, threshold vynechat |
-| Tříslo L (27.10., ✅ odeznělo do 8.11.; retest 25.11. 0/10) | Copenhagen 2×/tý (`09`); bolest na startu zpět → hop test (škála výše); bolí chůze / v noci → lékař + MR |
+| Bolest z boku kyčle L (**od 1.11.; 2.–8.11. při běhu ~1–2/10; 9.–15.11. 0–1/10: T 0 (výklus tlak 1/10), Pá „trochu“, Ne LR chvilku 1/10**; **8.12. mírně vně L spolu s tříslem**) | domácí program (`09`): boční výdrž u zdi denně, pak step-down a side plank, bez stlačení; LR ≤1,10× nejdelšího za 30 dní; ≥3/10 nebo roste týden od týdne → LR neprodlužovat, threshold vynechat |
+| Tříslo L (27.10., odeznělo do 8.11.; **znovu od LR 29.11., 8.12. 2–3/10, poskoky 2–3**; Copenhagen naposledy 11.11., lower 21.10.) | domácí program fáze 1–3 (`09`); poskoky každé ráno, běh jen při ≤1; Pá 11.12. pořád ≥2, bolí chůze / v noci nebo zhoršení → lékař + MR; pak Copenhagen natrvalo 2×/tý, v maratonském bloku min. 1×/tý |
 | Tlak v tříslech oboustranně vleže / v klidu (hlášeno 10.11., pár dní; při běhu 0, protažení uleví na chvíli; hodně sezení u hraní; **12.11. vleže lepší**, threshold bez bolesti) | nejspíš flexory kyčle po hodinách v sedu (+ skok na 29 km): sezení přerušovat, walking pad (`08`) — zlepšuje se → dál; před strides a thresholdem 5 testů ≤2/10, poskok 0 (squeeze, noha nahoru, kašel, FADIR, poskok); boule, bolest v noci nebo při běhu, zhoršení → lékař |
 | Rychlý sestup na začátku domácí trasy (5.11. 4:50 na −5 %; 9.–15.11. prvních 10 min 5:10–5:26, sestup 4:41–4:54) | prvních 10 min ≥5:45: z kopce kratší krok (~1,0 m), kadence nahoru, tempo ne (`05`) |
 | Velký sestup (sopka, lyže) | stupně podle sestupu (`04`) |
-| Moc rychlé hubnutí / nízká energetická dostupnost | 0,3–0,5 kg/tý, LR a threshold plně nakrmené (vzorec), udržování 2.–22.11. (tříslo) a v Gruzii, klidová HR, krevní test s hormony (`07`) |
+| Nízká energetická dostupnost | **hubnutí ukončeno 8.12.** (tříslo L 2×, pokaždé ~týden po startu hubnutí) → udržování do maratonu; LR a threshold plně nakrmené (vzorec), varovné signály a klidová HR, krevní test s hormony (`07`) |
 | Přestřelené threshold repy | 4:50–5:00 (od 25.11.; cílit na ~4:55), 500 m za 2:25–2:30, konec repu HR ≤168 |
 | Přestřelený začátek závodu | nacvičit na PM: prvních 5 km záměrně pomaleji |
-| Týden 30.11. a peak po PM | rozloženo (`04`) |
+| Víc novinek naráz (týden 30.11.: 5. běh + T na pásu + 40 % km v deficitu → tříslo) a peak po PM | max. 1 novinka/týden, v deficitu nic navíc (`11`); peak po PM rozložen (`04`) |
 | Horko v den závodu (>15 °C) | počítat s +1–3 min, rozhodnout ráno |

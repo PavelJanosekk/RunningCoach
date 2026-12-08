@@ -49,7 +49,7 @@ So  volno → UPPER
 Ne  LONG RUN
 ```
 - Upper 3×/tý je OK, ale **na údržbě** (další sval nahoře = kg navíc).
-- **Do 27.1. v deficitu** (kromě 2.–22.11. a Gruzie, `07`): sval drží váha na čince, ne objem → držet
+- **Od 8.12. udržování do maratonu** (deficit 21.10.–7.12. ukončen, `07`): sval drží váha na čince, ne objem → držet
   váhy, upper ~10 sérií/trénink, 2–3 RIR. 14.–20.10. bylo 15–21 sérií/trénink,
   13 z 18 sérií s RIR ≤1, nohy 4 série a lýtka/kyčle 0.
 - Pátek v týdnech se 2 kvalitami (Q2): max 15 min lýtka/plyo.
@@ -103,6 +103,63 @@ Ne  LONG RUN
   z boku hýždě/stehna v červenci: boční step-down, side plank s nohou,
   Copenhagen, single leg glute bridge nevynechávat.
 
+### Tříslo L + bok kyčle L — domácí program (od 8.12.)
+**Stav 8.12.:** tříslo L podruhé (27.10.; znovu náznak na LR 29.11., v týdnu
+30.11.–6.12. na startu běhů, nejvíc LR 6.12.; 8.12. 2–3/10), vepředu zevnitř
+(adduktory), mírně i vně (gluteus medius, viz níž); poskoky 2–3. Copenhagen
+v datech jen 1× (11.11., 2 série), lower naposledy 21.10.; sportovec 8.12.:
+Copenhagen i nohy poslední dobou vynechané.
+
+**Proč tohle:** nejsilněji podložené rizikové faktory pro tříslo jsou
+předchozí tříslo a slabé adduktory (Whittaker 2015) — ovlivnit jde jen síla.
+Copenhagen: +36 % excentrické síly adduktorů za 8 týdnů (Ishøi 2016), ve
+fotbale o 41 % méně potíží s třísly (Harøy 2019). Aktivní program adduktorů
+a břicha vrátil ke sportu 79 % proti 14 % u pasivní léčby (Hölmich 1999).
+Bok kyčle: výdrže a postupné posilování bez stlačení (LEAP, Mellor 2018).
+
+**Vybavení:** míč (nebo srolovaný polštář), gauč nebo židle, schod, zeď, podložka.
+
+**Pravidla**
+- Bolest při cviku **≤2/10** a ráno (poskoky, chůze) ne hůř → příště smíš
+  přidat. Ráno hůř → o stupeň zpět.
+- Obě strany (pravá jako prevence), začínat levou.
+- Nic nestrečovat (tříslo, hýždě), nekřížit nohy, nespát na levém boku.
+- Pauza, dokud poskoky nejsou 0: dragon flag, leg raise, těžký cable crunch,
+  lower (BSS, výpady), plyometrie.
+- Zapisovat do Fitness Hubu jako trénink „Tříslo doma“ (výdrže v sekundách).
+
+**Fáze 1 — teď (poskoky ≥2): každý den, ~12 min** (večer, stisk jde i vsedě u PC)
+| Cvik | Dávka | Jak |
+|---|---|---|
+| Stisk míče mezi koleny | 10 × 30 s, pauza 30 s | leh na zádech, kolena pokrčená, chodidla na zemi; síla tak, aby bolest byla ≤2/10 (začít ~50 %, každý den víc) |
+| Boční výdrž ve stoji | 5 × 30–45 s, ~70 % síly | stoj na levé, pravý bok ke zdi, pravé koleno pokrčené tlačí do zdi, pánev rovně; cítit vně levé hýždě; pak obráceně |
+| Most na obou nohách | 2 × 12, 2 s nahoře | |
+
+**Fáze 2 — poskoky ≤1 a běháš: 2× týdně po běhu, ~15 min** (ne 2 dny po
+sobě, ne den před a po LR → Út + Pá)
+| Cvik | Dávka | Jak |
+|---|---|---|
+| Stisk míče mezi koleny | 3 × 30 s | rozehřátí, ~80 % |
+| Copenhagen | 3 série / strana podle stupně (níž) | leh na boku na předloktí, horní noha na sedáku gauče, pánev zvednout do roviny s tělem; pro levé tříslo leh na pravém boku, levá noha nahoře |
+| Side plank | 2 × 20–40 s / strana | tělo rovně; později s horní nohou nahoře |
+| Boční step-down ze schodu | 2–3 × 8–10 / noha | stoj na schodu, druhá pata pomalu (3 s) k zemi vedle schodu, pánev rovně, koleno nad špičkou |
+| Jednonožný most | 2 × 10 / noha | 2 s nahoře |
+
+Ostatní dny po běhu 3 min: stisk 3 × 30 s + boční výdrž na levé 3 × 30 s.
+
+**Copenhagen — stupně** (o stupeň výš po 2 trénincích ≤1/10 a ráno bez zhoršení):
+1. krátká páka (koleno na gauči), výdrž 3 × 15 s → 3 × 30 s
+2. krátká páka, opakování 3 × 6 → 3 × 10 (pánev 3 s dolů k zemi, pak nahoru)
+3. dlouhá páka (kotník na gauči), výdrž 3 × 15 s → 3 × 30 s
+4. dlouhá páka, opakování 3 × 6 → 3 × 10
+
+**Fáze 3 — 2 týdny bez bolesti (poskoky 0, běh 0–1/10): natrvalo**
+- Copenhagen 2× týdně (stupeň 3–4), v maratonském bloku aspoň 1× týdně
+  (ve fotbale stačil v sezóně 1× týdně, Harøy 2019).
+- Lower zpět (šablona „Zima A“: BSS, RDL, lýtka; 2 série, 3 RIR), BSS první
+  týden lehce.
+- Side plank a step-down 1× týdně. Den před LR a den po LR nic z toho.
+
 ### Prevence třísel (po tříslu L 27.10., `03`)
 - **Mobilita/protahování zranění nepředchází** (metaanalýza Lauersen 2014,
   ~26 tis. sportovců: protahování ~0; silový trénink −⅓ zranění, −½ z
@@ -134,7 +191,7 @@ injekce i čekání).
 
   Tlak nohou dolů do podložky = adduktory (tříslo, ne bok). Stoj na pravé
   s levým kolenem do zdi = pracuje hlavně pravá.
-- **Kdy, ať se nezapomíná:** po každém běhu před sprchou varianta 1
+- **Kdy, ať se nezapomíná** (od 8.12. platí domácí program výš): po každém běhu před sprchou varianta 1
   (3 min); Po a Čt 10 min po gymu: side plank 2 × 20–30 s (→ s nohou),
   jednonožný most 2 × 10. **Copenhagen na kolenou 2 × 15–20 s 2×/tý:
   v den loweru + Pá po běhu** — ne 2 dny po sobě, ne den před / po LR.
@@ -156,6 +213,10 @@ injekce i čekání).
 - hned: cable crunch ~70 %, 2–3 RIR; Pallof press, dead bug, plank, side plank;
 - od ~16.11. (tříslo 1–2 týdny bez bolesti): leg raise s pokrčenými koleny;
 - od ~23.11.: dragon flag nejdřív jen negativy, pak plný.
+- **8.12.: dragon flag, leg raise a těžký cable crunch pauza, dokud poskoky
+  nejsou 0.** Dragon flag 17. a 20.10. (týden před tříslem 27.10.) a 3.12.
+  (3 dny před LR 6.12., kdy bolelo nejvíc) — souvislost nejistá, ale dlouhá
+  páka zatěžuje úpon břicha a adduktorů u stydké kosti.
 
 Pravidlo: tříslo při cviku ≤2/10 a druhý den ne hůř.
 
