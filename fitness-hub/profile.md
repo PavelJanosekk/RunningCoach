@@ -24,4 +24,4 @@ Jídlo během běhu (`fueling`) se do cíle nepočítá.
 - 2027-01-28–2027-02-14: `off` (bez cíle)
 - 2027-02-15 →: `maintenance` (udržování)
 
-Dnes (2027-01-01): režim `maintenance`, cíl 3000 kcal.
+Dnes (2027-01-02): režim `maintenance`, cíl 3000 kcal.
